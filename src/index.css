@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ou-crimson: #841617;
+  --color-ou-cream: #FDF9D8;
+  --color-ou-gray: #4D4D4D;
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
